@@ -106,6 +106,20 @@ try {
 ```
 ---
 
+## Links
+
+Learn more about the [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Product Categorization API](https://sharpapi.com/en/catalog/ai/e-commerce/product-categorization)
+- [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator)
+- [Spam Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/spam-detector)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
